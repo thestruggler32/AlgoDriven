@@ -1,16 +1,44 @@
-# React + Vite
+# AlgoDriven - Advanced Compression Visualization
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, real-time visualization engine for text compression algorithms. Built with React, Vite, and Framer Motion, this project demonstrates compression concepts with a premium, glassmorphic UI.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Real-Time Compression Engine**: See compression statistics update instantly as you type.
+- **Algorithm Comparison**: A dynamic bar chart comparing Huffman Coding, RLE (Run-Length Encoding), and LZW against the original ASCII text.
+- **Bit-Level Viewer**: A character-by-character breakdown showing exactly how many bits Huffman encoding saves compared to standard 8-bit ASCII.
+- **Interactive Huffman Tree Builder**: A step-by-step, animated priority queue visualizer that demonstrates how the Huffman tree is constructed from character frequencies.
 
-## React Compiler
+## Prerequisites
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Node.js (v18 or higher recommended)
+- npm (Node Package Manager)
 
-## Expanding the ESLint configuration
+## Quick Start (Windows)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Simply double-click the `start.bat` file in the root directory. It will automatically:
+1. Check for and install missing dependencies.
+2. Start the local development server.
+3. Open the application in your default web browser (usually at `http://localhost:5173`).
+
+## Manual Installation & Usage
+
+If you prefer to run it manually via the terminal:
+
+1. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Open your browser and navigate to the URL provided in the terminal (e.g., `http://localhost:5173`).
+
+## Tech Stack
+- **Framework**: React + Vite
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Styling**: Vanilla CSS with a custom glassmorphism design system
