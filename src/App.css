@@ -1,0 +1,43 @@
+.app-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+.app-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+.app-header .logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.app-header h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(to right, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.app-header h1 span {
+  font-weight: 300;
+  color: var(--accent-primary);
+  -webkit-text-fill-color: var(--accent-primary);
+}
+.app-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.app-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .app-content {
+    grid-template-columns: 1fr;
+  }
+}
